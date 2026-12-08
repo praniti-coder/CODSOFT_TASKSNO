@@ -1,63 +1,35 @@
-# Task 1 – Rule-Based Chatbot
+# Tic-Tac-Toe AI using Minimax Algorithm
 
-## 📌 Objective
-Build a simple chatbot that responds to user inputs based on predefined rules using if-else conditions, keyword matching, and pattern matching.  
-This project helps understand natural language processing basics and conversation flow.
+## 📌 Overview
+This project implements a Tic-Tac-Toe game where a human plays against an
+AI opponent powered by the Minimax algorithm.  
+The AI is unbeatable and always plays the optimal move.
 
----
+## 🎯 Features
+- Human vs AI gameplay
+- Minimax algorithm for perfect play
+- Unbeatable AI
+- Clean Python code
+- Runs in terminal
 
-## 📁 Project Structure
-Task1_Chatbot/
-├── chatbot.py
-├── README.md
-└── screenshots/
-
-yaml
-Copy code
-
----
-
-## 🚀 How to Run the Project
-1. Install Python 3.  
-2. Open Terminal / CMD inside this folder:
-cd Task1_Chatbot
+## ▶️ How to Run
+python tic_tac_toe_ai.py
 
 markdown
 Copy code
-3. Run the chatbot:
-python chatbot.py
 
-yaml
-Copy code
+## 🧠 Algorithm
+- AI evaluates all possible game configurations.
+- Maximize its winning chances (O).
+- Minimize human winning chances (X).
+- Scores:
+  - Win: +10
+  - Lose: -10
+  - Draw: 0
 
----
+## 📁 Files Included
+- tic_tac_toe_ai.py
+- README.md
 
-## 🧠 Features
-- Responds to greetings (hello, hi, hey…)  
-- Answers basic questions like “how are you”  
-- Provides help messages  
-- Detects problem keywords (issue, error, not working…)  
-- Understands simple “what is …” queries  
-- Handles unknown messages with fallback response  
-- Ends conversation when user types “bye”  
-- Fully rule-based (matches CodSoft Task 1 requirements)
+<img width="1728" height="450" alt="image" src="https://github.com/user-attachments/assets/c9ef7bf5-329d-4138-bf74-f76d73401d54" />
 
----
-
-## 🛠️ Technologies Used
-- Python  
-- If-Else Statements  
-- Keyword Matching  
-- Regular Expressions (Pattern Matching)
-
----
-
-## 📸 Screenshots
-<img width="1672" height="341" alt="image" src="https://github.com/user-attachments/assets/1007a9a0-863c-406e-be8c-7512dbb9fef7" />
-
-
----
-
-## 📄 Conclusion
-This chatbot is created using predefined rules and simple logic.  
-It demonstrates the fundamentals of conversational flow and rule-based NLP, completing **CodSoft AI 
