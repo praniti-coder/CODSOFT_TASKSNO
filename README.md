@@ -1,35 +1,66 @@
-# Tic-Tac-Toe AI using Minimax Algorithm
+# Task 4 – Recommendation System
 
-## 📌 Overview
-This project implements a Tic-Tac-Toe game where a human plays against an
-AI opponent powered by the Minimax algorithm.  
-The AI is unbeatable and always plays the optimal move.
+**CodSoft Artificial Intelligence Internship**
 
-## 🎯 Features
-- Human vs AI gameplay
-- Minimax algorithm for perfect play
-- Unbeatable AI
-- Clean Python code
-- Runs in terminal
+## Project description
+This project is a content-based movie recommendation system. It suggests movies with genres and descriptions similar to a movie selected by the user.
 
-## ▶️ How to Run
-python tic_tac_toe_ai.py
+## How it works
+1. Reads movie titles, genres and overviews from `data/movies.csv`.
+2. Combines genre and overview text into one feature.
+3. Converts text into numerical TF-IDF vectors.
+4. Uses cosine similarity to find movies with similar content.
+5. Displays the top recommendations.
 
-markdown
-Copy code
+## Technologies
+- Python
+- Pandas
+- Scikit-learn
+- TF-IDF
+- Cosine similarity
 
-## 🧠 Algorithm
-- AI evaluates all possible game configurations.
-- Maximize its winning chances (O).
-- Minimize human winning chances (X).
-- Scores:
-  - Win: +10
-  - Lose: -10
-  - Draw: 0
+## Project files
+```text
+Task4_RecommendationSystem/
+├── recommendation_system.py
+├── requirements.txt
+├── README.md
+└── data/
+    └── movies.csv
+```
 
-## 📁 Files Included
-- tic_tac_toe_ai.py
-- README.md
+## Installation
+Use Python 3.9 or later. Open a terminal in this folder and run:
 
-<img width="1728" height="450" alt="image" src="https://github.com/user-attachments/assets/c9ef7bf5-329d-4138-bf74-f76d73401d54" />
+```bash
+pip install -r requirements.txt
+```
 
+## Run the project
+
+Interactive mode:
+```bash
+python recommendation_system.py
+```
+
+Choose a movie directly:
+```bash
+python recommendation_system.py --title "The Dark Knight"
+```
+
+Choose the number of recommendations:
+```bash
+python recommendation_system.py --title "The Dark Knight" --count 3
+```
+
+## Dataset
+A small sample movie dataset is included in `data/movies.csv`. You can add more rows using the same columns: `title`, `genres`, and `overview`.
+
+## Note
+This is a learning/demo project using a small sample dataset. Recommendations depend on the descriptions and genres in that dataset.
+
+## Internship task
+**Task 4: Recommendation System** – Create a system that suggests items based on user preferences using content-based filtering or collaborative filtering.
+
+## Author
+Praniti Choudhary
